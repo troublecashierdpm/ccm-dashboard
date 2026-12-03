@@ -259,7 +259,7 @@ export default function HomePage() {
                 </div>
               </div>
               <div className={`absolute -bottom-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-[#e20074] rounded-[1rem] flex items-center justify-center shadow-lg border-2 border-white/20 z-30 ${isFalling ? 'anim-logo-drop' : ''}`}>
-                 <span className="text-white font-black text-sm tracking-tighter">AEON</span>
+                 <span className="text-white font-black text-sm tracking-tighter">CCM</span>
               </div>
               <div className={`absolute w-7 h-8 bg-[#9c1869] border-t-2 border-l-2 border-[#ff6bb6] rounded-[1.5rem] transition-all duration-500 z-40 shadow-lg ${isPasswordFocused ? 'top-12 left-4 rotate-[45deg] scale-110' : isFalling ? 'anim-hand-catch-l' : 'top-[6rem] -left-2 rotate-[-20deg]'}`}></div>
               <div className={`absolute w-7 h-8 bg-[#9c1869] border-t-2 border-r-2 border-[#ff6bb6] rounded-[1.5rem] transition-all duration-500 z-40 shadow-lg ${isPasswordFocused ? 'top-12 right-4 -rotate-[45deg] scale-110' : isFalling ? 'anim-hand-catch-r' : 'top-[6rem] -right-2 rotate-[20deg]'}`}></div>
